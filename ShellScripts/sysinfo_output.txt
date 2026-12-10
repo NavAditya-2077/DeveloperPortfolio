@@ -1,0 +1,19 @@
+==============================================
+ System Report
+ Name: Navaditya | Roll No: 2601420021
+ Date: Thu Dec 10 12:58:10 UTC 2026
+==============================================
+
+CPU Model : 12th Gen Intel(R) Core(TM) i5-12450H
+CPU Cores : 12
+
+Memory    : Total 7.6Gi, Used 527Mi
+
+Top 3 processes by CPU usage:
+  PID   %CPU  COMMAND
+  1312  0.0   awk
+  1311  0.0   head
+  1310  0.0   sort
+
+==============================================
+Report generated successfully
