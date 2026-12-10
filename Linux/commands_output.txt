@@ -1,0 +1,52 @@
+$ ls -la ~
+total 40
+drwxr-x--- 5 navaditya navaditya 4096 Dec 10 12:52 .
+drwxr-xr-x 3 root      root      4096 Dec 10 12:44 ..
+-rw-r--r-- 1 navaditya navaditya  220 Dec 10 12:44 .bash_logout
+-rw-r--r-- 1 navaditya navaditya 3771 Dec 10 12:44 .bashrc
+drwxr-x--- 4 navaditya navaditya 4096 Dec 10 12:46 .cache
+drwxr-x--- 3 navaditya navaditya 4096 Dec 10 12:46 .config
+-rw-r--r-- 1 navaditya navaditya  173 Dec 10 12:49 .gitconfig
+-rw------- 1 navaditya navaditya   20 Dec 10 12:49 .lesshst
+-rw-rw-r-- 1 navaditya navaditya    0 Dec 10 12:46 .motd_shown
+-rw-r--r-- 1 navaditya navaditya  807 Dec 10 12:44 .profile
+drwxr-xr-x 8 navaditya navaditya 4096 Dec 10 12:52 DeveloperPortfolio
+
+$ ps aux | head -10
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.1  24500 15564 ?        Ss   12:43   0:00 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  12:43   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   12:43   0:00 init-watcher
+root           7  0.0  0.0   3852  2452 hvc0     Sl+  12:43   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          57  0.0  0.2  50404 16972 ?        S<s  12:43   0:00 /usr/lib/systemd/systemd-journald
+systemd+      93  0.0  0.1  22416 14472 ?        Ss   12:43   0:00 /usr/lib/systemd/systemd-resolved
+root         102  0.0  0.1  34832 12148 ?        Ss   12:43   0:00 /usr/lib/systemd/systemd-udevd
+root         127  0.0  0.0   2888  1944 ?        Ss   12:43   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         128  0.0  0.0   4472  3144 ?        Ss   12:43   0:00 /usr/sbin/cron -f -P
+
+$ df -h
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         476G  219G  257G  47% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.9G   36K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  3.4M  3.8G   1% /init
+none            3.9G  548K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           780M   12K  780M   1% /run/user/1000
+C:\             476G  219G  257G  47% /mnt/c
+
+$ free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       523Mi       7.0Gi       4.1Mi       291Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
