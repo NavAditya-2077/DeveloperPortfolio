@@ -8,7 +8,7 @@ Values below were collected in Ubuntu (WSL2) running on Windows, using lscpu, fr
 | Number of Cores | 12 |
 | Total RAM | 7.6Gi |
 | Available RAM | 7.1Gi |
-| Primary Storage | 512 GB SSD SSD |
+| Primary Storage | 512 GB SSD |
 | Operating System | Ubuntu 26.04.1 LTS |
 | Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 
